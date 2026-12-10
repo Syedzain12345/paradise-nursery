@@ -1,16 +1,22 @@
-# React + Vite
+# Paradise Nursery
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Paradise Nursery is a plant-shop web application built with React and Redux.
+It lets you browse plants by category, add them to a shopping cart, change
+quantities, and review your cart before checkout.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Browse plants in three categories: Air Purifying Plants, Aromatic Fragrant
+  Plants, and Insect Repellent Plants (6 plants in each category)
+- Product cards with a photo, name, and price for every plant
+- Add to Cart with Redux state management (adding the same plant again
+  increases its quantity)
+- Shopping cart page with quantity + / - controls, per-item cost, Delete,
+  and a running total
+- Landing page, About Us page, and navigation between Home, Plants, and Cart
 
-## React Compiler
+## How to run
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+npm install
+npm run dev
